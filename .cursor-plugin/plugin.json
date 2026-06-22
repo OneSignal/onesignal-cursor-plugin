@@ -1,0 +1,27 @@
+{
+  "name": "onesignal",
+  "displayName": "OneSignal",
+  "version": "0.1.0",
+  "description": "OneSignal workflows for messaging, audience segmentation, templates, Journeys, mobile SDK setup, and API integration through the OneSignal MCP server.",
+  "author": {
+    "name": "OneSignal"
+  },
+  "homepage": "https://onesignal.com",
+  "repository": "https://github.com/OneSignal/onesignal-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "onesignal",
+    "mcp",
+    "push-notifications",
+    "email",
+    "sms",
+    "in-app-messages",
+    "journeys",
+    "segments"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "skills/",
+  "rules": "rules/",
+  "commands": "commands/",
+  "mcpServers": "mcp.json"
+}
