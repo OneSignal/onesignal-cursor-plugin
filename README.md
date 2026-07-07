@@ -3,7 +3,6 @@
 OneSignal workflows for Cursor. This plugin packages:
 
 - The hosted OneSignal MCP server.
-- OneSignal skills for messages, segments, templates, Journeys, custom events, and mobile SDK setup.
 - A setup skill for Cursor/MCP authentication.
 - Safety rules for sends, writes, production apps, and secrets.
 - Commands for setup, test notification planning, and delivery debugging.
@@ -41,17 +40,11 @@ Verify:
 1. Cursor sees the OneSignal plugin.
 2. Cursor lists the OneSignal MCP server under MCP settings.
 3. Read-only tools such as `onesignal_health`, `onesignal_config`, or `onesignal_reference_overview` work.
-4. Domain skills appear and trigger for OneSignal setup, messaging, segments, templates, Journeys, custom events, and mobile SDK questions.
+4. The OneSignal setup skill appears and triggers for plugin setup and MCP authentication questions.
 
 ## Included Skills
 
 - `onesignal-setup`
-- `onesignal-messages`
-- `onesignal-segments`
-- `onesignal-templates`
-- `onesignal-journeys`
-- `onesignal-custom-events`
-- `onesignal-mobile-sdk-setup`
 
 ## Included Commands
 
