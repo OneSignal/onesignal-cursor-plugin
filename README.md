@@ -19,7 +19,7 @@ This plugin uses OAuth through the hosted OneSignal MCP server.
 The plugin MCP config points Cursor at the OneSignal OAuth MCP endpoint:
 
 ```text
-https://mcp.onesignal.com/mcp/oauth
+https://api.onesignal.com/mcp/oauth
 ```
 
 When Cursor starts the MCP connection, follow the OAuth prompt to connect your OneSignal account. Do not paste OAuth tokens, API keys, or other secrets into chat or source files.

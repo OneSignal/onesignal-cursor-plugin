@@ -2,7 +2,7 @@
   "mcpServers": {
     "onesignal": {
       "type": "http",
-      "url": "https://mcp.onesignal.com/mcp/oauth",
+      "url": "https://api.onesignal.com/mcp/oauth",
       "auth": {
         "CLIENT_ID": "cc47a6ac-7ec3-45f0-8090-909ec35ae682"
       }

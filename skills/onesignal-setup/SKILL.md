@@ -48,7 +48,7 @@ If tools appear but calls fail:
 
 1. Confirm the user completed the OneSignal OAuth flow in Cursor.
 2. Confirm the account has access to OneSignal MCP.
-3. Check whether the server URL is `https://mcp.onesignal.com/mcp/oauth`.
+3. Check whether the server URL is `https://api.onesignal.com/mcp/oauth`.
 4. Retry with a read-only utility tool.
 
 ## Safety Defaults
