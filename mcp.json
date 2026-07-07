@@ -2,10 +2,7 @@
   "mcpServers": {
     "onesignal": {
       "type": "http",
-      "url": "https://mcp.onesignal.com/mcp",
-      "headers": {
-        "api_key": "${env:ONESIGNAL_REST_API_KEY}"
-      }
+      "url": "https://mcp.onesignal.com/mcp/oauth"
     }
   }
 }
