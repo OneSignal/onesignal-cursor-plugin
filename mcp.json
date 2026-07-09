@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://api.onesignal.com/mcp/oauth",
       "auth": {
-        "CLIENT_ID": "cc47a6ac-7ec3-45f0-8090-909ec35ae682"
+        "CLIENT_ID": "1fa917d8-98d4-419b-a9ca-2cf0ab8fccdc"
       }
     }
   }
