@@ -9,8 +9,7 @@ When using OneSignal tools or generating OneSignal API code, treat sends and wri
 
 ## Secrets
 
-- Never ask the user to paste a REST API key, OAuth token, or private key into chat or source files.
-- Use environment variables such as `ONESIGNAL_REST_API_KEY`.
+- Never ask the user to paste API keys, OAuth tokens, private keys, or other secrets into chat or source files.
 - Never commit `.env` files or real credentials.
 - Redact keys in logs, examples, screenshots, and support text.
 
@@ -42,4 +41,3 @@ For large audiences or any production blast, ask for an extra confirmation after
 - Do not assume "everyone" means every user record; clarify subscribed audience and channel.
 - Do not bypass Cursor MCP approval prompts.
 - If a OneSignal capability is unavailable through MCP, explain the limitation and provide dashboard/API guidance instead of inventing a tool.
-

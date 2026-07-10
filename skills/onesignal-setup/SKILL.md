@@ -1,6 +1,6 @@
 ---
 name: onesignal-setup
-description: Use this skill when the user wants to install, configure, authenticate, test, or troubleshoot the OneSignal Cursor plugin or OneSignal MCP server. Triggers on "set up OneSignal in Cursor", "configure the OneSignal MCP", "ONESIGNAL_REST_API_KEY", "MCP server failed", "how do I connect Cursor to OneSignal", or any first-run plugin setup question.
+description: Use this skill when the user wants to install, configure, authenticate, test, or troubleshoot the OneSignal Cursor plugin or OneSignal MCP server. Triggers on "set up OneSignal in Cursor", "configure the OneSignal MCP", "how do I connect Cursor to OneSignal", or any first-run plugin setup question.
 ---
 
 # OneSignal Cursor Plugin Setup
@@ -9,34 +9,20 @@ description: Use this skill when the user wants to install, configure, authentic
 
 Help the user connect Cursor to OneSignal through the hosted OneSignal MCP server.
 
-This plugin currently uses OneSignal REST API key authentication. OAuth support can be added later after the hosted OAuth MCP flow is verified end to end in Cursor.
+This plugin uses OAuth through the hosted OneSignal MCP server.
 
 ## Required Setup
 
 The user needs:
 
 - Cursor with plugin support.
-- A OneSignal app.
-- A OneSignal REST API key for that app.
-- The `ONESIGNAL_REST_API_KEY` environment variable available to Cursor.
-
-The plugin MCP config sends the key as an `api_key` header to:
-
-```text
-https://mcp.onesignal.com/mcp
-```
+- A OneSignal account.
 
 ## Authentication Guidance
 
-Tell users to set the environment variable before opening Cursor:
+Tell users to follow Cursor's OAuth prompt for the OneSignal MCP server. Never ask users to paste OAuth tokens, API keys, private keys, or credentials into chat, source files, rules, skills, commits, screenshots, or issue reports.
 
-```bash
-export ONESIGNAL_REST_API_KEY=replace-with-your-rest-api-key
-```
-
-Use a test app or least-privilege key first. Never ask users to paste API keys into chat, source files, rules, skills, commits, screenshots, or issue reports.
-
-If Cursor was already open when the variable was set, ask the user to reload Cursor with `Developer: Reload Window` or fully restart Cursor.
+If Cursor was already open when the plugin was installed or updated, ask the user to reload Cursor with `Developer: Reload Window` or fully restart Cursor.
 
 ## First Test
 
@@ -45,7 +31,6 @@ Use a read-only or utility MCP tool first. Prefer:
 - `onesignal_health`
 - `onesignal_config`
 - `onesignal_reference_overview`
-- `list_segments` with a known test app id
 
 Do not start with message sends, segment updates, template updates, Journey creation, exports, or subscription transfers.
 
@@ -61,17 +46,16 @@ If tools do not appear:
 
 If tools appear but calls fail:
 
-1. Confirm `ONESIGNAL_REST_API_KEY` exists in Cursor's environment.
-2. Confirm the key is for the app being queried.
-3. Confirm the app has MCP access enabled if feature flags are used.
+1. Confirm the user completed the OneSignal OAuth flow in Cursor.
+2. Confirm the account has access to OneSignal MCP.
+3. Check whether the server URL is `https://api.onesignal.com/mcp/oauth`.
 4. Retry with a read-only utility tool.
 
 ## Safety Defaults
 
 For any write or send operation:
 
-- Prefer test apps and test users.
-- Summarize app id, audience, content, timing, and expected effect.
+- Prefer test users and narrow test audiences.
+- Summarize audience, content, timing, and expected effect.
 - Require explicit user approval before running the tool.
-- Add an extra confirmation for large audiences, production apps, deletes, or irreversible operations.
-
+- Add an extra confirmation for large audiences, production sends, deletes, or irreversible operations.

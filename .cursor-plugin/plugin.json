@@ -2,7 +2,7 @@
   "name": "onesignal",
   "displayName": "OneSignal",
   "version": "0.1.0",
-  "description": "OneSignal workflows for messaging, audience segmentation, templates, Journeys, mobile SDK setup, and API integration through the OneSignal MCP server.",
+  "description": "Connect Cursor to OneSignal through the OneSignal MCP server.",
   "author": {
     "name": "OneSignal"
   },

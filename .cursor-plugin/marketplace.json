@@ -1,0 +1,17 @@
+{
+  "name": "onesignal",
+  "owner": {
+    "name": "OneSignal"
+  },
+  "metadata": {
+    "description": "OneSignal Cursor plugins.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "onesignal",
+      "source": ".",
+      "description": "Connect Cursor to OneSignal through the OneSignal MCP server."
+    }
+  ]
+}
